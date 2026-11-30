@@ -2,19 +2,19 @@
 
 Can you trace the anonymous guy?
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Anonymous/1.png)
 
 ## Overview
 
 Open the PCAP file using *Wireshark*, and you will notice that there are many different protocols.
 
-![2](2.png)
+![2](../../images/Anonymous/2.png)
 
 ## FTP Protocol
 
 We can see that there is FTP traffic, so we will use the `ftp` filter.
 
-![3](3.png)
+![3](../../images/Anonymous/3.png)
 
 ## Viewing the Packet Content
 
@@ -27,7 +27,7 @@ ZmxhZ3thbm9ueW1vdXNfdDBfdGgzX2VuZH0=
 
 ```
 
-![4](4.png)
+![4](../../images/Anonymous/4.png)
 
 ## Decoding Base64 and Getting the Flag
 
@@ -35,7 +35,7 @@ We will decode the text using [CyberChef](https://gchq.github.io/CyberChef/).
 
 After decoding it, the flag will appear.
 
-![5](5.png)
+![5](../../images/Anonymous/5.png)
 
 ## Another Way
 
@@ -44,7 +44,7 @@ There is another way to do this by using the `strings` command on the PCAP file.
 ```bash
 strings anonymous.pcap
 ```
-![6](6.png)
+![6](../../images/Anonymous/6.png)
 
 ## Final Flag
 

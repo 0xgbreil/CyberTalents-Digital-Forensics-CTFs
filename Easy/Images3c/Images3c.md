@@ -3,7 +3,7 @@
 ## Challenge Description
 Securing an important image requires good encryption. so we added extra security layer for your photo and now is unbreakable!
 
-![Challenge Description](images/1.png)
+![Challenge Description](../../images/Images3c/images/1.png)
 
 ---
 
@@ -17,7 +17,7 @@ unzip cyber.zip
 
 The archive contains an image named `cyber.jpg`.
 
-![ Image ](images/2.png)
+![ Image ](../../images/Images3c/images/2.png)
 
 ## **File Identification**
 
@@ -29,7 +29,7 @@ file cyber.jpg
 
 The output confirms that it is a JPEG image.
 
-![ Image ](images/3.png)
+![ Image ](../../images/Images3c/images/3.png)
 
 ## **Extracting Hidden Data**
 
@@ -41,7 +41,7 @@ steghide extract -sf cyber.jpg
 
 However, the extraction failed because the image is protected with a passphrase.
 
-![ Image ](images/4.png)
+![ Image ](../../images/Images3c/images/4.png)
 
 ## **Cracking the Passphrase**
 
@@ -59,7 +59,7 @@ The passphrase was successfully recovered:
 
 StegCracker also extracted the hidden data into `cyber.jpg.out`.
 
-![ Image ](images/5.png)
+![ Image ](../../images/Images3c/images/5.png)
 
 ## **Extracting the Flag**
 

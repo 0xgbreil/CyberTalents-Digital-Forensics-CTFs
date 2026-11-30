@@ -5,7 +5,7 @@
 
 After tracking a cyber criminal, We were able to extract this firmware from a DSL modem . Try to find the flag !!!
 
-![ADSL Modem Challenge](1.png)
+![ADSL Modem Challenge](../../images/ADSL%20Moderm/1.png)
 
 ## Solution
 
@@ -31,7 +31,7 @@ unrar e TL-MR3220+V2+_FW.bin
 
 During extraction, the tool displays an **Archive comment** containing the flag.
 
-![ADSL Modem Challenge](2.png)
+![ADSL Modem Challenge](../../images/ADSL%20Moderm/2.png)
 
 ## **Flag**
 

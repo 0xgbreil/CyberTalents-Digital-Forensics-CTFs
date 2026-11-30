@@ -2,7 +2,7 @@
 
 someone hiding a secret in this file. can you help me to recover the flag from the secret 
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Sad%20mummy/1.png)
 
 ---
 ## Identifying the File Type and Trying to Open It
@@ -23,7 +23,7 @@ unzip lost-backup.zip
 
 The archive requires a password.
 
-![2](2.png)
+![2](../../images/Sad%20mummy/2.png)
 
 
 
@@ -48,7 +48,7 @@ So, the ZIP password is:
 automotive
 ```
 
-![3](3.png)
+![3](../../images/Sad%20mummy/3.png)
 
 ## Getting the Flag
 
@@ -58,7 +58,7 @@ Now we can extract the ZIP file and find the text file containing the flag.
 cat presentation.txt
 ```
 
-![4](4.png)
+![4](../../images/Sad%20mummy/4.png)
 
 ## Final Flag
 

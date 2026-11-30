@@ -6,14 +6,14 @@ Just Open the File and Capture the flag. Submission in MD5.
 File:
 `G&P+lists.docx`
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/G%26P%20List/1.png)
 
 ---
 
 ## Opening the File
 The file was opened using LibreOffice Writer and appeared normal with no visible suspicious content.
 
-![Opening Document](2.png)
+![Opening Document](../../images/G%26P%20List/2.png)
 
 ---
 
@@ -24,7 +24,7 @@ Since `.docx` files are ZIP archives, I used:
 binwalk G&P+lists.docx
 
 ```
-![3](3.png)
+![3](../../images/G%26P%20List/3.png)
 
 ## Extracting Files
 
@@ -43,7 +43,7 @@ cat Flag.txt
 
 ```
 
-![3](4.png)
+![3](../../images/G%26P%20List/4.png)
 
 Output:
 

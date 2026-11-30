@@ -1,14 +1,14 @@
 # Cypher Anxiety  Challenge Description
 An image was leaked from a babies store. the manager is so annoyed because he needs to identify the image to fire charges against the responsible employee. the key is the md5 of the image
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Cypher%20Anxiety/1.png)
 
 ---
 
 ## Downloading the File
 Start by downloading the provided file, which is a compressed archive. After downloading, extract its contents to get the `.pcap` file.
 
-![Download](2.png)
+![Download](../../images/Cypher%20Anxiety/2.png)
 
 ---
 
@@ -21,7 +21,7 @@ strings 'find the image.pcap' | more
 
 ```
 
-![3](3.png)
+![3](../../images/Cypher%20Anxiety/3.png)
 
 You will notice that there is a massage for us Tell us that the password for cryptcat description key is P@sswordaya and the port is 7070 in the pcap.
 
@@ -42,7 +42,7 @@ tcp.port==7070
 
 From the filtered packets, inspect the PSH packets since they carry actual data.
 
-![4](4.png)
+![4](../../images/Cypher%20Anxiety/4.png)
 
 ## Extracting the Stream
 
@@ -53,7 +53,7 @@ Right click → Follow → TCP Stream
 
 Change the format from ASCII to Raw, then save the stream as a raw file.
 
-![5](5.png)
+![5](../../images/Cypher%20Anxiety/5.png)
 
 ## Reconstructing the Data
 
@@ -73,7 +73,7 @@ nc 127.0.0.1 1234 < file
 After a few seconds, stop the connection using CTRL+C. The output file should now be a JPEG image.
 
 
-![6](6.png)
+![6](../../images/Cypher%20Anxiety/6.png)
 
 
 ## Getting the Flag

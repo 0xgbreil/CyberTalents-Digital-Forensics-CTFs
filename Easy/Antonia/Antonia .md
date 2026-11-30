@@ -4,7 +4,7 @@ Antonia evidence from the IR team, can you pls double-check the photo hash for i
 
 flag format flag{md5:sha1}
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Antonia/1.png)
 
 ## Overview
 
@@ -14,7 +14,7 @@ We will use a tool like [FTK Imager](https://www.exterro.com/ftk-downloads/ftk-i
 
 We can see three files, including the image. Since we need to calculate the hash of the image, we will extract it by double-clicking on it, then selecting **Export File**, and saving it to our computer.
 
-![2](2.png)
+![2](../../images/Antonia/2.png)
 
 ## Calculating the Hash and Getting the Flag
 
@@ -25,7 +25,7 @@ We only need the **MD5** and **SHA1** hashes because the flag format is:
 ```text
 flag{md5:sha1}
 ```
-![3](3.png)
+![3](../../images/Antonia/3.png)
 
 ## Final Flag
 

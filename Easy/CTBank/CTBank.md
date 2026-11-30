@@ -2,7 +2,7 @@
 
 our client bank is under attack, may the logs will help
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/CTBank/1.png)
 
 ---
 
@@ -16,7 +16,7 @@ We can see that the challenge file is compressed, so we will extract it using th
 
 We can see that it contains an `access.log` file, which is a log file that records requests and activity on a web server.
 
-![2](2.png)
+![2](../../images/CTBank/2.png)
 
 ## Analyzing the File
 
@@ -29,7 +29,7 @@ cat access.log | less
 
 We will notice some suspicious entries related to potential flag access attempts. Among them, one request stood out:
 
-![3](3.png)
+![3](../../images/CTBank/3.png)
 
 ## URL Decoding
 
@@ -38,7 +38,7 @@ We can see that it is an SQL Injection, and what we need is the **ASCII payload*
 We will decode it using [CyberChef](https://gchq.github.io/CyberChef/).
 
 
-![4](4.png)
+![4](../../images/CTBank/4.png)
 
 ## ASCII to Text
 
@@ -46,7 +46,7 @@ We can see that the values are ASCII characters, so we will convert them to text
 
 After converting them, we will get the flag.
 
-![5](5.png)
+![5](../../images/CTBank/5.png)
 
 ---
 

@@ -2,7 +2,7 @@
 
 We found the following file on a machine, we know it contains a secret but we do not know what this file is can you help us obtain the code?
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/File%20Found/1.png)
 
 ---
 
@@ -13,7 +13,7 @@ First, we check the file type using the `file` command.
 ```bash
 file foundfile
 ```
-![2](2.png)
+![2](../../images/File%20Found/2.png)
 
 ## Getting the Readable Text
 
@@ -31,7 +31,7 @@ SYNT{SBERAFVPF_101}
 
 This looks like a **Caesar cipher**.
 
-![3](3.png)
+![3](../../images/File%20Found/3.png)
 
 
 ## Decoding the Cipher
@@ -40,7 +40,7 @@ We can decode the cipher using an online tool like [Cryptii](https://cryptii.com
 
 Using key `13`, we get the flag.
 
-![4](4.png)
+![4](../../images/File%20Found/4.png)
 
 
 ### Using Bash
@@ -55,7 +55,7 @@ for I in $(seq 25); do
 done
 ```
 
-![5](5.png)
+![5](../../images/File%20Found/5.png)
 
 ## Final Flag
 

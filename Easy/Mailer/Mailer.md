@@ -2,7 +2,7 @@
 
 we got the evidence for the phishing Email but we need to know the name of malware file .
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Mailer/1.png)
 
 ---
 
@@ -16,7 +16,7 @@ file Inbox Sent
 
 The result shows that `Sent` is a text file, while `Inbox` is an HTML document. Both files contain email-related data.
 
-![2](2.png)
+![2](../../images/Mailer/2.png)
 
 ## Step 2: Viewing the Content
 
@@ -24,7 +24,7 @@ The files are too large to read manually using `cat`, so I renamed them with the
 
 However, the content was still messy and the tools could not properly parse the files.
 
-![3](3.png)
+![3](../../images/Mailer/3.png)
 
 ## Step 3: Searching for Suspicious Files
 
@@ -41,7 +41,7 @@ ctbank.com/Mal_strike8941934890753353453.exe
 http://www.ctbank.com/Mal_strike8941934890753353453.exe
 ```
 
-![4](4.png)
+![4](../../images/Mailer/4.png)
 
 ## Step 4: Identifying the Malware
 
@@ -51,7 +51,7 @@ We consider this the malicious file because:
 2. The long random-looking number in the filename looks suspicious.
 3. The other results were mostly marketing URLs, opt-out links, or spam content.
 
-![5](5.png)
+![5](../../images/Mailer/5.png)
 
 ## Final Flag
 

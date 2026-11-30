@@ -11,7 +11,7 @@ When you encounter a challenge, any challenge at all, and you don’t know the a
 
 The challenge we have before us contains a dataset, a compressed image of a user’s hard disk. And the challenge is trying to test our knowledge of Browser Forensics, or more specifically, Mozilla Firefox forensics. If you think this clue gives you an idea and you want to try to solve the challenge one last time, feel free to pause and try again. If not, let’s do it together.
 
-![F0xy Challenge](1.png)
+![F0xy Challenge](../../images/F0xy/1.png)
 
 ## Solution
 
@@ -35,19 +35,19 @@ Select the required ingest modules. There is no need to enable every module, as 
 
 Enable the relevant modules and proceed with the ingestion process.
 
-![Ingest Module Configuration](2.png)
+![Ingest Module Configuration](../../images/F0xy/2.png)
 
 ### Step 5: Examine the Disk Image
 
 Once ingestion is complete, start examining the results in Autopsy.
 
-![Autopsy Case Overview](3.png)
+![Autopsy Case Overview](../../images/F0xy/3.png)
 
 Navigate to **Data Artifacts → Web History**.
 
 You will notice that the user visited Twitter and accessed its login page. This indicates that the Firefox profile may contain useful login information.
 
-![Twitter Web History](4.png)
+![Twitter Web History](../../images/F0xy/4.png)
 
 ### Step 6: Locate the Firefox Profile
 
@@ -57,7 +57,7 @@ Navigate to the Firefox profile directory shown in the source file path:
 
 Locate the profile associated with the user.
 
-![Firefox Profile Location](5.png)
+![Firefox Profile Location](../../images/F0xy/5.png)
 
 ### Step 7: Extract the Firefox Profile
 
@@ -115,7 +115,7 @@ python firefox_decrypt.py -v "PATH_TO_FIREFOX_PROFILE"
 Replace `PATH_TO_FIREFOX_PROFILE` with the path to the extracted Firefox profile.
 
 The tool successfully decrypts the saved credentials and reveals the Twitter login information.
-![Firefox Profile Location](6.png)
+![Firefox Profile Location](../../images/F0xy/6.png)
 
 ## **Flag**
 

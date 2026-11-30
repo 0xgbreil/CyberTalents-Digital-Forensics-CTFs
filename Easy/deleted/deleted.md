@@ -1,7 +1,7 @@
 # deleted Challenge Description
 hi john i need your assistance to recover my drive
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/deleted/1.png)
 
 ---
 
@@ -15,7 +15,7 @@ file deleted.E01
 
 The output shows that it is an **EnCase image file format**, a forensic disk image format commonly used to store and analyze digital evidence.
 
-![File](2.png)
+![File](../../images/deleted/2.png)
 
 ---
 
@@ -27,7 +27,7 @@ https://www.exterro.com/digital-forensics-software/ftk-imager
 
 After browsing the image contents, a file named `flag.txt` was found in the root directory, containing the flag.
 
-![Flag](3.png)
+![Flag](../../images/deleted/3.png)
 
 ---
 

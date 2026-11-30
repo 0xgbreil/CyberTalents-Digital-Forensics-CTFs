@@ -3,7 +3,7 @@
 ## Challenge Description
 someone hiding a secret in this file, can you help me to recover the flag from the secret
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/X-File/1.png)
 
 ---
 
@@ -21,7 +21,7 @@ The password was successfully recovered:
 automotive
 ```
 
-![Password Cracking](2.png)
+![Password Cracking](../../images/X-File/2.png)
 
 ---
 
@@ -35,7 +35,7 @@ unzip -P automotive lost-backup.zip
 
 This revealed a file named `presentation.txt` containing the flag.
 
-![Extracted File](3.png)
+![Extracted File](../../images/X-File/3.png)
 
 ---
 

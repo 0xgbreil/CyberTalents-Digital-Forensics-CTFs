@@ -1,7 +1,7 @@
 # Message in a Bottle     Challenge Description
 That's so easy. Just Capture the Flag
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Message%20in%20a%20Bottle/1.png)
 
 ---
 
@@ -12,7 +12,7 @@ To determine the file type, the following command was used:
 file message-in-bottle.png
 ```
 
-![2](2.png)
+![2](../../images/Message%20in%20a%20Bottle/2.png)
 
 ## Steganography Analysis
 
@@ -23,13 +23,13 @@ https://github.com/syvaidya/openstego/releases/tag/openstego-0.6.1
 
 This tool was used to extract hidden data from the image.
 
-![3](3.png)
+![3](../../images/Message%20in%20a%20Bottle/3.png)
 
 ## Extracting Hidden Data
 
 Load the image into OpenStego, specify the output location, then choose the "Extract Data" option to retrieve the hidden content.
 
-![4](4.png)
+![4](../../images/Message%20in%20a%20Bottle/4.png)
 
 ## Final Flag
 

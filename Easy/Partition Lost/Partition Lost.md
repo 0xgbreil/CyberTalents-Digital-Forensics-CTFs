@@ -1,7 +1,7 @@
 # Partition Lost Challenge Description
 Our Company's CEO had a car accident. His HDD was damaged and he lost all his files and partitions. Can you help him to recover his important data
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Partition%20Lost/1.png)
 
 ---
 
@@ -11,7 +11,7 @@ After downloading the file, the `file` command was used:
 ```bash
 file partition-lost.ad1
 ```
-![2](2.png)
+![2](../../images/Partition%20Lost/2.png)
 The output shows that it is generic data. However, based on the `.ad1` extension, it is actually a forensic image file (AccessData Logical Image) commonly used to store digital evidence in a structured format.
 
 ---
@@ -27,7 +27,7 @@ strings partition-lost.ad1 | grep -i flag
 
 The flag can be clearly identified in the output.
 
-![3](3.png)
+![3](../../images/Partition%20Lost/3.png)
 
 ---
 
@@ -43,7 +43,7 @@ After loading the image, navigate to the root directory where a compressed file 
 
 can be found. The flag is located inside this archive.
 
-![4](4.png)
+![4](../../images/Partition%20Lost/4.png)
 
 ---
 

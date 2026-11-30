@@ -1,7 +1,7 @@
 # Search in Trash Challenge Description
 My HDD was destroyed in an accident. However, I was able to recover my recycle bin file. Can you know the flag?
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/Search%20in%20Trash/1.png)
 
 ---
 
@@ -13,7 +13,7 @@ file search-trash
 ```
 The output shows that it is a Windows Recycle Bin INFO2 file (Windows 2000 / Windows XP).
 
-![2](2.png)
+![2](../../images/Search%20in%20Trash/2.png)
 ---
 
 ## Analyzing the File
@@ -26,7 +26,7 @@ rifiuti2 search-trash
 
 During the analysis, a file name was identified that appears to contain the flag.
 
-![3](3.png)
+![3](../../images/Search%20in%20Trash/3.png)
 
 ## Alternative Method
 
@@ -37,7 +37,7 @@ strings search-trash | grep -i flag
 
 ```
 
-![4](4.png)
+![4](../../images/Search%20in%20Trash/4.png)
 
 ## Final Flag
 

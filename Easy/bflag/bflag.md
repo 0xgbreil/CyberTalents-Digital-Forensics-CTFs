@@ -3,7 +3,7 @@
 ## Challenge Description
 All of us started from the bottom. Now it’s your turn.
 
-![Challenge Description](1.png)
+![Challenge Description](../../images/bflag/1.png)
 
 ---
 
@@ -21,7 +21,7 @@ wget https://dr-hubchallenges.s3.us-west-2.amazonaws.com/network/bflag.pcapng
 
 Before opening the capture in Wireshark, I checked the file type to confirm that it was a PCAP file.
 
-![File Type](2.png)
+![File Type](../../images/bflag/2.png)
 
 ---
 
@@ -52,8 +52,8 @@ Following the HTTP stream revealed a JSON response containing the following quot
 Sometimes I push the door close button on people running towards the elevator. I just need my own elevator sometimes. My sanctuary.
 ```
 
-![Output](3.png)
-![Output](4.png)
+![Output](../../images/bflag/3.png)
+![Output](../../images/bflag/4.png)
 This information appears to be related to the challenge and can be used to continue the analysis.
 
 ## Final Flag

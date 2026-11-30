@@ -1,5 +1,6 @@
-# CyberTalents-Digital-Forensics-CTFs
-This repository contains writeups and solutions for all Digital Forensics challenges on the CyberTalents platform.
+# CyberTalents Digital Forensics Writeups
+
+A collection of Digital Forensics CTF writeups and solutions from the CyberTalents platform, documenting the investigation process, analysis techniques, and findings behind each challenge.
 
 ![Screenshot](images/1.png)
 

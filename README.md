@@ -1,6 +1,8 @@
 # CyberTalents-Digital-Forensics-CTFs
 This repository contains writeups and solutions for all Digital Forensics challenges on the CyberTalents platform.
 
+![Screenshot](images/1.png)
+
 ## Challenges Writeups
 
 | Challenge Name | Difficulty | Writeup |
@@ -62,5 +64,10 @@ This repository contains writeups and solutions for all Digital Forensics challe
 | Rogueone | Hard | [View Writeup](Hard/Rogueone.txt) |
 | Thr3at | Hard | [View Writeup](Hard/Thr3at.txt) |
 
-![Screenshot](images/1.png)
 
+## Contact
+
+For any questions or feedback, please feel free to contact me:
+
+- **LinkedIn:** [0xgbreil](https://www.linkedin.com/in/0xgbreil/)
+- **Twitter (X):** [@0xgbreil](https://x.com/0xgbreil)
